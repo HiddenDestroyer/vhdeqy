@@ -1,0 +1,11 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+/* TEAM */
+Creator: Sperax
+GitHub: https://github.com/Sperax
+From: Earth
+
+/* SITE */
+Last update: 2026-02-11
+Language: English
+Doctype: Markdown
+Tools: VS Code, GitHub Codespaces, GitHub Copilot, Claude Code
